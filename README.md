@@ -8,7 +8,7 @@ you.
 
 Runs on your own machine. Nothing leaves it.
 
-**[roundtable.watch](https://roundtable.watch)** · [What works](#what-works) · [Roadmap](ROADMAP.md)
+[What works](#what-works) · [Roadmap](ROADMAP.md)
 
 ![The home page](web/public/shots/home.webp)
 
